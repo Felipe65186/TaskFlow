@@ -4,6 +4,16 @@ Task Flow é um aplicativo web simples para organizar tarefas do dia a dia.
 
 O projeto foi desenvolvido em Python com Streamlit e usa arquivos JSON para salvar as tarefas e as preferências do usuário.
 
+## Prévia
+
+### Visão geral
+
+![Visão geral do Task Flow](screenshots/TaskFlow1.JPG)
+
+### Lista de tarefas
+
+![Lista de tarefas do Task Flow](screenshots/TaskFlow2.JPG)
+
 ## Funcionalidades
 
 - Cadastro de tarefas
